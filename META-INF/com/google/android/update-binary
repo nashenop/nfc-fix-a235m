@@ -1,0 +1,4 @@
+ui_print "NFC Fix A235M - overlay vendor NFC"
+ui_print "Copia las libs NFC del vendor A235M antes de flashear."
+set_perm_recursive $MODPATH 0 0 0755 0644
+set_perm $MODPATH/system/vendor/lib64/*.so 0 0 0644 2>/dev/null

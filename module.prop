@@ -1,0 +1,7 @@
+id=nfc_fix_a235m_v2
+name=NFC Fix A235M (vendor overlay)
+version=1.0
+versionCode=1
+author=freebuff
+description=Overlay NFC libs/HAL/configs del vendor del A235M sobre el port A236V.
+minMagisk=20.4
